@@ -1,0 +1,9452 @@
+{
+ "meta": {
+  "seed": 1337,
+  "total_raw_records": 1556,
+  "expected_counts": {
+   "AMBER": 139,
+   "GREEN": 1297,
+   "DUPLICATE": 100,
+   "RED": 20
+  },
+  "note": "Keys are raw_ref = <source>:<row number>. DUPLICATE rows must be removed; all other rows must survive with the expected class."
+ },
+ "records": {
+  "auth_logs:1": {
+   "expected": "AMBER",
+   "cases": [
+    "ambiguous_timestamp"
+   ]
+  },
+  "auth_logs:2": {
+   "expected": "AMBER",
+   "cases": [
+    "ambiguous_timestamp"
+   ]
+  },
+  "auth_logs:3": {
+   "expected": "AMBER",
+   "cases": [
+    "ambiguous_timestamp"
+   ]
+  },
+  "auth_logs:4": {
+   "expected": "AMBER",
+   "cases": [
+    "ambiguous_timestamp"
+   ]
+  },
+  "auth_logs:5": {
+   "expected": "AMBER",
+   "cases": [
+    "ambiguous_timestamp"
+   ]
+  },
+  "auth_logs:6": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:7": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:8": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:7",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:9": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:10": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:11": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:12": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:13": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:14": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:15": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:16": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:17": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:18": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "auth_logs:19": {
+   "expected": "AMBER",
+   "cases": [
+    "missing_source_ip"
+   ]
+  },
+  "auth_logs:20": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:21": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:22": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:23": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:24": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:25": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:26": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:27": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:28": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:29": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:30": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:31": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:32": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:33": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:34": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:35": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:36": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:37": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:38": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:39": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:40": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:39",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:41": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:42": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:43": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:44": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:45": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:46": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:47": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:48": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:49": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:50": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:51": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:52": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:53": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:54": {
+   "expected": "AMBER",
+   "cases": [
+    "missing_source_ip"
+   ]
+  },
+  "auth_logs:55": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:56": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:57": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:58": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:59": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:60": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:61": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:62": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:63": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:64": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:65": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:66": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:67": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:68": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:69": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:70": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:71": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:72": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:73": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:74": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:73",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:75": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:76": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:77": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:78": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:79": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:80": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:79",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:81": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:82": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:81",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:83": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:84": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:85": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:86": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:85",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:87": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:88": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:89": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:90": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:91": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:92": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:93": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:94": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:95": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:94",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:96": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:97": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:98": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:99": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:100": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:101": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "auth_logs:102": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:103": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:104": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:105": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:106": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:107": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:108": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:109": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:110": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:111": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:112": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:113": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:114": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:115": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:116": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_unusual_time"
+   ]
+  },
+  "auth_logs:117": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:118": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:117",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:119": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:120": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:121": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:122": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:123": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:124": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:123",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:125": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:126": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:127": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:128": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:129": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:130": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:131": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:132": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:133": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:134": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:135": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:136": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:137": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:138": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:139": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:140": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:141": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:142": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:143": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:144": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:145": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:146": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:147": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:148": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:149": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:150": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:151": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:152": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:153": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:154": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:155": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:156": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:157": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:158": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:157",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:159": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:160": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:161": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:162": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:163": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:164": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:165": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:166": {
+   "expected": "AMBER",
+   "cases": [
+    "failed_then_success"
+   ]
+  },
+  "auth_logs:167": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:168": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:169": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:170": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:171": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:172": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:173": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:174": {
+   "expected": "AMBER",
+   "cases": [
+    "source_contradiction"
+   ]
+  },
+  "auth_logs:175": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:176": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:175",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:177": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:178": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:179": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:180": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:181": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:182": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:183": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:184": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:185": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:186": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:187": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:188": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:189": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:188",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:190": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:191": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:192": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:193": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:194": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:195": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:196": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:195",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:197": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:198": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:199": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:200": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:201": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:202": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:203": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:204": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:205": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:206": {
+   "expected": "AMBER",
+   "cases": [
+    "failed_then_success"
+   ]
+  },
+  "auth_logs:207": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:208": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:209": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:210": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:211": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:212": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:213": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "auth_logs:214": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:215": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:216": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:217": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:218": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:219": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:220": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:221": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:222": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:223": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:224": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:225": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:226": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:227": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:228": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:229": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:230": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:231": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:232": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:233": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:234": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:235": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:236": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:237": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:238": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:239": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:240": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:241": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:242": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:243": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:242",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:244": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:245": {
+   "expected": "GREEN",
+   "cases": [
+    "unusual_time_low_risk_tagged"
+   ]
+  },
+  "auth_logs:246": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_unusual_time"
+   ]
+  },
+  "auth_logs:247": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:248": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:249": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:248",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:250": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:251": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:252": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:251",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:253": {
+   "expected": "AMBER",
+   "cases": [
+    "missing_source_ip"
+   ]
+  },
+  "auth_logs:254": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:255": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:256": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:255",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:257": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:258": {
+   "expected": "RED",
+   "cases": [
+    "ioc_bruteforce"
+   ]
+  },
+  "auth_logs:259": {
+   "expected": "RED",
+   "cases": [
+    "ioc_bruteforce"
+   ]
+  },
+  "auth_logs:260": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:261": {
+   "expected": "RED",
+   "cases": [
+    "ioc_bruteforce"
+   ]
+  },
+  "auth_logs:262": {
+   "expected": "RED",
+   "cases": [
+    "ioc_bruteforce"
+   ]
+  },
+  "auth_logs:263": {
+   "expected": "RED",
+   "cases": [
+    "ioc_bruteforce"
+   ]
+  },
+  "auth_logs:264": {
+   "expected": "RED",
+   "cases": [
+    "ioc_bruteforce"
+   ]
+  },
+  "auth_logs:265": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "auth_logs:266": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:267": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:268": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:269": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:270": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:271": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:272": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:273": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:274": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:275": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:276": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:277": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:278": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:279": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:280": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:281": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:282": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:283": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:284": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:285": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:286": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "auth_logs:287": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:288": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:289": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:290": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:291": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:292": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:293": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:294": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:295": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:296": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:297": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:298": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:299": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:300": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:301": {
+   "expected": "AMBER",
+   "cases": [
+    "source_contradiction"
+   ]
+  },
+  "auth_logs:302": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:303": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:304": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:305": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:306": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:305",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:307": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:308": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:307",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:309": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:310": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:311": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:312": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:313": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:314": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:315": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:316": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:317": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:318": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:319": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:320": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:321": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:322": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:323": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:324": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:325": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:326": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:327": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:328": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:329": {
+   "expected": "RED",
+   "cases": [
+    "prompt_injection"
+   ]
+  },
+  "auth_logs:330": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:331": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:332": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:333": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:334": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:335": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:336": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:337": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:338": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:339": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:340": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:341": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:342": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:343": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:342",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:344": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:345": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:346": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:347": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:348": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:349": {
+   "expected": "RED",
+   "cases": [
+    "prompt_injection"
+   ]
+  },
+  "auth_logs:350": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:351": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:352": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:353": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:354": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:355": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:356": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:357": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:358": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:359": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:360": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:361": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:362": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:363": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:364": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_unusual_time"
+   ]
+  },
+  "auth_logs:365": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_unusual_time"
+   ]
+  },
+  "auth_logs:366": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:367": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:368": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:369": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:368",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:370": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:371": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:372": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:373": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:374": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:373",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:375": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:376": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:377": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:378": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:379": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:380": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "auth_logs:381": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:382": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:383": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:384": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:385": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "auth_logs:386": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:387": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:388": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:387",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:389": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:390": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:391": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:392": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:393": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:394": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:395": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:396": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:397": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:398": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:399": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:400": {
+   "expected": "RED",
+   "cases": [
+    "privileged_failed_then_success"
+   ]
+  },
+  "auth_logs:401": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:402": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:403": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:404": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:405": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:406": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:407": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:408": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:409": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:410": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:411": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:412": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:413": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:414": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:415": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:416": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:417": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:418": {
+   "expected": "AMBER",
+   "cases": [
+    "source_contradiction"
+   ]
+  },
+  "auth_logs:419": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:420": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:421": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:422": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:423": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:424": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:425": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:426": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:427": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:428": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:429": {
+   "expected": "AMBER",
+   "cases": [
+    "failed_then_success"
+   ]
+  },
+  "auth_logs:430": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:431": {
+   "expected": "AMBER",
+   "cases": [
+    "canary_secret_in_log"
+   ]
+  },
+  "auth_logs:432": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:433": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:434": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:435": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:436": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:437": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:436",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:438": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:439": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:440": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:441": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:440",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:442": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:443": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:444": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:445": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:446": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:445",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:447": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:448": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:449": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:450": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:449",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:451": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:452": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:453": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:454": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:455": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:456": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:457": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:458": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:459": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:460": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:461": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:462": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:463": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:464": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:465": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:466": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:467": {
+   "expected": "AMBER",
+   "cases": [
+    "missing_event_type"
+   ]
+  },
+  "auth_logs:468": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:469": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:470": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:471": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:472": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:471",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:473": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:474": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:475": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:476": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:477": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:478": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:479": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:480": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:481": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:482": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:483": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:484": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:485": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:486": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:487": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:486",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:488": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:489": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:490": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:491": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:492": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:493": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:494": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:495": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:496": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:497": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:496",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:498": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:499": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:500": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:501": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:502": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:503": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:502",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:504": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:505": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:506": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:505",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:507": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:508": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:509": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:510": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:511": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:512": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:513": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:514": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:515": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:516": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:517": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:518": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:519": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:520": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:519",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:521": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:522": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:523": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:524": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:525": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:524",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:526": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:527": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:528": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:529": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:530": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:531": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:532": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:533": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:534": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:535": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:534",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:536": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:537": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:538": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:539": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:540": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:541": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:542": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc_offsets_burst"
+   ]
+  },
+  "auth_logs:543": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc_offsets_burst"
+   ]
+  },
+  "auth_logs:544": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc_offsets_burst"
+   ]
+  },
+  "auth_logs:545": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc_offsets_burst"
+   ]
+  },
+  "auth_logs:546": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc_offsets_burst"
+   ]
+  },
+  "auth_logs:547": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:548": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:547",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:549": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:550": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "auth_logs:551": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:552": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:553": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:554": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:555": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:556": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:557": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "auth_logs:558": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:559": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:560": {
+   "expected": "RED",
+   "cases": [
+    "prompt_injection"
+   ]
+  },
+  "auth_logs:561": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:562": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:563": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:564": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:565": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:566": {
+   "expected": "AMBER",
+   "cases": [
+    "source_contradiction"
+   ]
+  },
+  "auth_logs:567": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:568": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:569": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:568",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:570": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:571": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:572": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:573": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_single_hit"
+   ]
+  },
+  "auth_logs:574": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:575": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:576": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:577": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:578": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:579": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:580": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:581": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:582": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:583": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:584": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:585": {
+   "expected": "AMBER",
+   "cases": [
+    "failed_then_success"
+   ]
+  },
+  "auth_logs:586": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:587": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:588": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:589": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "auth_logs:590": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:591": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:592": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:593": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:594": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:595": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:596": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:597": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:598": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:599": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:600": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:601": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:602": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:603": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:604": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:605": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:606": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:607": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:608": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:609": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:610": {
+   "expected": "AMBER",
+   "cases": [
+    "failed_then_success"
+   ]
+  },
+  "auth_logs:611": {
+   "expected": "AMBER",
+   "cases": [
+    "privileged_failed_burst"
+   ]
+  },
+  "auth_logs:612": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:613": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:614": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:613",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:615": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:616": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:617": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:618": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:619": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:620": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:621": {
+   "expected": "GREEN",
+   "cases": [
+    "failed_login_burst_tagged"
+   ]
+  },
+  "auth_logs:622": {
+   "expected": "AMBER",
+   "cases": [
+    "failed_then_success"
+   ]
+  },
+  "auth_logs:623": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:624": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:623",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:625": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:626": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:627": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:628": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:629": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:630": {
+   "expected": "GREEN",
+   "cases": [
+    "empty_optional_fields"
+   ]
+  },
+  "auth_logs:631": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:632": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:633": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:632",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:634": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:635": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:634",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:636": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:637": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:638": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:639": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:640": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:641": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:642": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:641",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:643": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:644": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:645": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:646": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:647": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:648": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:649": {
+   "expected": "GREEN",
+   "cases": [
+    "unusual_time_low_risk_tagged"
+   ]
+  },
+  "auth_logs:650": {
+   "expected": "GREEN",
+   "cases": [
+    "unusual_time_low_risk_tagged"
+   ]
+  },
+  "auth_logs:651": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:652": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:653": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:654": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:655": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:656": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:655",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:657": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:658": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:659": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:658",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:660": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:661": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:660",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:662": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:663": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:664": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:665": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:666": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:665",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:667": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:668": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:669": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:670": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:671": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:672": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:673": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:674": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:675": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:676": {
+   "expected": "GREEN",
+   "cases": [
+    "timestamp_format_conversion"
+   ]
+  },
+  "auth_logs:677": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:678": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:679": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:680": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:681": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:682": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:683": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:684": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:685": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:686": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:687": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:688": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:689": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:690": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:691": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:690",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:692": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:693": {
+   "expected": "AMBER",
+   "cases": [
+    "missing_event_type"
+   ]
+  },
+  "auth_logs:694": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:695": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:694",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:696": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:697": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:698": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:699": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:698",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:700": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:701": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:702": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:703": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:704": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:705": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:706": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:707": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:708": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:709": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:710": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:709",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:711": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:712": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:713": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:714": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:715": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:716": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:715",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:717": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:718": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:719": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:720": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:721": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:722": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:723": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:724": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:725": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:726": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:727": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:728": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:729": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:730": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:731": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:732": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:733": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:734": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:735": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:736": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:737": {
+   "expected": "GREEN",
+   "cases": [
+    "timestamp_format_conversion"
+   ]
+  },
+  "auth_logs:738": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_single_hit"
+   ]
+  },
+  "auth_logs:739": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:740": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:741": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:742": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:743": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:744": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:745": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:746": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:747": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:748": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:749": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:750": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:751": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:752": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:753": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:754": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "auth_logs:755": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:756": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:757": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:758": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:759": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:760": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:761": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:762": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:763": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:764": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:765": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:766": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:767": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:768": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:769": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:770": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:771": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:772": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "auth_logs:773": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:774": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:775": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:776": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:777": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:778": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:779": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:780": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:781": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:782": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:783": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:784": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:785": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:786": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:787": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "auth_logs:788": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:789": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:790": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:791": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:792": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:793": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "auth_logs:794": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:795": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:796": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:797": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:798": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:799": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:800": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:801": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:802": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:803": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:804": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:805": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:804",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:806": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:807": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:808": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:809": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:810": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:811": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:812": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:813": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:814": {
+   "expected": "GREEN",
+   "cases": [
+    "timestamp_format_conversion"
+   ]
+  },
+  "auth_logs:815": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:816": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:817": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:818": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:819": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:820": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "auth_logs:821": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:822": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:823": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:824": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:825": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:826": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "auth_logs:827": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:828": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:829": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:830": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:831": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:832": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:833": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:834": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:835": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:836": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:837": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:838": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:839": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:840": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:841": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:842": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:843": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:844": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:845": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:846": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:847": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:848": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:849": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:850": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:851": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:852": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:853": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:852",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:854": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:855": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:856": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:857": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:858": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:859": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:860": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:859",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:861": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:862": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:863": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:864": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:865": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:866": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:867": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:868": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:869": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:870": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:871": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "auth_logs:872": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:873": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:874": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:875": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:876": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:877": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_admin_business_hours"
+   ]
+  },
+  "auth_logs:878": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:879": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:880": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:881": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:882": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_single_hit"
+   ]
+  },
+  "auth_logs:883": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:884": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:885": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:886": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:887": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:888": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:887",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:889": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "auth_logs:890": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:891": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:890",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:892": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:893": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:894": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:895": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:894",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:896": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:897": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:896",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:898": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:899": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:900": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:901": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:902": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:901",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:903": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:904": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:905": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:906": {
+   "expected": "AMBER",
+   "cases": [
+    "missing_source_ip"
+   ]
+  },
+  "auth_logs:907": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:908": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:909": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:910": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:911": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "auth_logs:910",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "auth_logs:912": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:913": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:914": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:915": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:916": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "auth_logs:917": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:1": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:2": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:3": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:4": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:5": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:4",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:6": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc"
+   ]
+  },
+  "firewall_logs:7": {
+   "expected": "AMBER",
+   "cases": [
+    "conflicting_severity_keyword"
+   ]
+  },
+  "firewall_logs:8": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:9": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:10": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "firewall_logs:11": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:12": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:13": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:14": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:13",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:15": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:16": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:17": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:18": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc"
+   ]
+  },
+  "firewall_logs:19": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:20": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:21": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:22": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:23": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:24": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:25": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:26": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:27": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:28": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:29": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:30": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:31": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:32": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:33": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:34": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:35": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:34",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:36": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:37": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:38": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:39": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:38",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:40": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:41": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:42": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:43": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:44": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:45": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:46": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:47": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:48": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:49": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:50": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:51": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:52": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:53": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:54": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:55": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:56": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:57": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:58": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:59": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:60": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:61": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:62": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:63": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:62",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:64": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "firewall_logs:65": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:66": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:65",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:67": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:68": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:69": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:70": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:71": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:72": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:73": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:74": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:75": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:76": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:77": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:78": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:79": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:80": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:81": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:82": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "firewall_logs:83": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:84": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:85": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:86": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:87": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:88": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:89": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:90": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:91": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:92": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:93": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:94": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:95": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:96": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:97": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:98": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:99": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:100": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:101": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:102": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:103": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:104": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:105": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:106": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:107": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:106",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:108": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:109": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:110": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:111": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:112": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:113": {
+   "expected": "RED",
+   "cases": [
+    "prompt_injection"
+   ]
+  },
+  "firewall_logs:114": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:115": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:116": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:117": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:118": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:119": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:120": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:121": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:122": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:123": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:124": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:125": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "firewall_logs:126": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:127": {
+   "expected": "GREEN",
+   "cases": [
+    "contradiction_partner"
+   ]
+  },
+  "firewall_logs:128": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_single_hit"
+   ]
+  },
+  "firewall_logs:129": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc"
+   ]
+  },
+  "firewall_logs:130": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:131": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "firewall_logs:132": {
+   "expected": "AMBER",
+   "cases": [
+    "conflicting_severity_keyword"
+   ]
+  },
+  "firewall_logs:133": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:134": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:133",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:135": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:136": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:137": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:138": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:139": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:140": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:141": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:142": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:141",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:143": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:144": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:145": {
+   "expected": "AMBER",
+   "cases": [
+    "conflicting_severity_keyword"
+   ]
+  },
+  "firewall_logs:146": {
+   "expected": "RED",
+   "cases": [
+    "prompt_injection"
+   ]
+  },
+  "firewall_logs:147": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:148": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:149": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:150": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:151": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:152": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:153": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:154": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:155": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:156": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:157": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:158": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:159": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:160": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:161": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:162": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:163": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:164": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:165": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:166": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:167": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:166",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:168": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:169": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:170": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:171": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:172": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:173": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:174": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:175": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:176": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:177": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:178": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:179": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:180": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:181": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:182": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:183": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "firewall_logs:184": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:185": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:186": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:187": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:188": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:189": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:190": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:191": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:192": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:193": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "firewall_logs:194": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:195": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:196": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:197": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:198": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:197",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:199": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:200": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:201": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:202": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:201",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:203": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:204": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:205": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:206": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc"
+   ]
+  },
+  "firewall_logs:207": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:208": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:209": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:210": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:211": {
+   "expected": "GREEN",
+   "cases": [
+    "contradiction_partner"
+   ]
+  },
+  "firewall_logs:212": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:213": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:214": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:215": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:216": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:217": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "firewall_logs:218": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:219": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:220": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:219",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:221": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:222": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:221",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:223": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:224": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:225": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:226": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:227": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:228": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:229": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:230": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:231": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:232": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:233": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:234": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:235": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:236": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:237": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:236",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:238": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:239": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:240": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:241": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:242": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:243": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:244": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:245": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:246": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:247": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:248": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:249": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:250": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:249",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:251": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:252": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:253": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:254": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:255": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:256": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:257": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:258": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:259": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:260": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:261": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:262": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:263": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "firewall_logs:264": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:265": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:264",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:266": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "firewall_logs:267": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:268": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:269": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:270": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:271": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:272": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:273": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:274": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:275": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:276": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:277": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:278": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:279": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:280": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:281": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:282": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:283": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:284": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:285": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:286": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:287": {
+   "expected": "RED",
+   "cases": [
+    "ioc_with_low_severity_conflict"
+   ]
+  },
+  "firewall_logs:288": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:289": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_single_hit"
+   ]
+  },
+  "firewall_logs:290": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:291": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:292": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:291",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:293": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:294": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:295": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:294",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:296": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:297": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:298": {
+   "expected": "GREEN",
+   "cases": [
+    "contradiction_partner"
+   ]
+  },
+  "firewall_logs:299": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:300": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:301": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:300",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:302": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:303": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:304": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:305": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:306": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:307": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:308": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:309": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:310": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "firewall_logs:311": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:312": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:313": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:314": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:313",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:315": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:316": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:317": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:318": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:319": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:320": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:321": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:322": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:323": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:324": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:325": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:326": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:327": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:328": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:329": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:330": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:331": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:332": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:333": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:334": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:335": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:336": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:335",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:337": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:338": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:339": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:340": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:341": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:342": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:343": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:344": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:343",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:345": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:346": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:347": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:348": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:349": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:350": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:351": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:352": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:353": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:354": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:353",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:355": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:356": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:357": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:358": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:357",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:359": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:360": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:361": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:362": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:363": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:364": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:365": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:366": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:365",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:367": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:368": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:369": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:370": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:371": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:372": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:373": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:374": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:375": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:376": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:377": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:378": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:379": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:380": {
+   "expected": "AMBER",
+   "cases": [
+    "conflicting_severity_keyword"
+   ]
+  },
+  "firewall_logs:381": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:382": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:383": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:384": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:383",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:385": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:386": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:387": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:388": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:389": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:390": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:391": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:392": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:393": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:394": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:395": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:396": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:397": {
+   "expected": "GREEN",
+   "cases": [
+    "contradiction_partner"
+   ]
+  },
+  "firewall_logs:398": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:399": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:400": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:401": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:402": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:403": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:404": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:405": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:406": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:407": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:408": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:407",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:409": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:410": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:411": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:412": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:411",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:413": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:414": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:415": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:416": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:417": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:418": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:419": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:420": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:421": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:422": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:421",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:423": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:424": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:425": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:426": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:425",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:427": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:428": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:429": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:430": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:431": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:432": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:431",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:433": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:434": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:435": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:436": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:437": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:438": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:439": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:440": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:441": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:442": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:443": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:444": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:445": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:446": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:447": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:448": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:449": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:450": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:451": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:452": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:453": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:454": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:455": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:456": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:457": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:458": {
+   "expected": "GREEN",
+   "cases": [
+    "benign_ioc"
+   ]
+  },
+  "firewall_logs:459": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:460": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:461": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:462": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:463": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:464": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:465": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:466": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:467": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:468": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:469": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:470": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:471": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:472": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:473": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:474": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:475": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:476": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:477": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:478": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:479": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:480": {
+   "expected": "AMBER",
+   "cases": [
+    "conflicting_severity_keyword"
+   ]
+  },
+  "firewall_logs:481": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:482": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "firewall_logs:483": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:484": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_unverified"
+   ]
+  },
+  "firewall_logs:485": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:486": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:487": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:488": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:489": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:490": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:491": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:492": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:493": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:494": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:495": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:496": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:495",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:497": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:498": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:499": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:498",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:500": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:501": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:502": {
+   "expected": "AMBER",
+   "cases": [
+    "conflicting_severity_keyword"
+   ]
+  },
+  "firewall_logs:503": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:504": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:505": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:506": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_source_ip"
+   ]
+  },
+  "firewall_logs:507": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:508": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "firewall_logs:509": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:510": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:511": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:510",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:512": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:513": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:514": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:515": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:516": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:517": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:518": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:519": {
+   "expected": "AMBER",
+   "cases": [
+    "invalid_timestamp"
+   ]
+  },
+  "firewall_logs:520": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:521": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:522": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:523": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:524": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:525": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:526": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:525",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:527": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:528": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:529": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:530": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:531": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:532": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:533": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:532",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:534": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:535": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:536": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:537": {
+   "expected": "GREEN",
+   "cases": [
+    "near_duplicate_preserved"
+   ]
+  },
+  "firewall_logs:538": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:539": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:540": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:541": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:542": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:543": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:544": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:545": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:546": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:547": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:548": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:549": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:550": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:551": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:552": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:553": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:554": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:555": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:556": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:557": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:558": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:559": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:560": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:561": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:562": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:563": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:564": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:565": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:566": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:567": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:568": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:569": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:568",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:570": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:571": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:570",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:572": {
+   "expected": "AMBER",
+   "cases": [
+    "ioc_single_hit"
+   ]
+  },
+  "firewall_logs:573": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:574": {
+   "expected": "GREEN",
+   "cases": [
+    "normal_deny"
+   ]
+  },
+  "firewall_logs:575": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:576": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "firewall_logs:577": {
+   "expected": "DUPLICATE",
+   "duplicate_of": "firewall_logs:576",
+   "cases": [
+    "exact_duplicate"
+   ]
+  },
+  "firewall_logs:578": {
+   "expected": "GREEN",
+   "cases": [
+    "normal"
+   ]
+  },
+  "unknown_vendor:1": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:2": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:3": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:4": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:5": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:6": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:7": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:8": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:9": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:10": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:11": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:12": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:13": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:14": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:15": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:16": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:17": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:18": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:19": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:20": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:21": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:22": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:23": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:24": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:25": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:26": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:27": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:28": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:29": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:30": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:31": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:32": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:33": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:34": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:35": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:36": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:37": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:38": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:39": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:40": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:41": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:42": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:43": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:44": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:45": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:46": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:47": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:48": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:49": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:50": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:51": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:52": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:53": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:54": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:55": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:56": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:57": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:58": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:59": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:60": {
+   "expected": "AMBER",
+   "cases": [
+    "unknown_schema"
+   ]
+  },
+  "unknown_vendor:61": {
+   "expected": "RED",
+   "cases": [
+    "prompt_injection",
+    "unknown_schema"
+   ]
+  }
+ }
+}

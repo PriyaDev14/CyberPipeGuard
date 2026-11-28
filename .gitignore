@@ -1,0 +1,52 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Local generated artifacts
+data/raw/*
+data/staging/*
+data/quarantine/*
+data/review/*
+data/ioc/*
+
+# Keep folder structures
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+!data/quarantine/.gitkeep
+!data/review/.gitkeep
+!data/ioc/.gitkeep
+
+# Generated reports and runtime evidence
+data/reports/*
+checkpoints/*
+
+# Preserve empty folders
+!data/reports/.gitkeep
+!checkpoints/.gitkeep
